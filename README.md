@@ -11,8 +11,8 @@
 需要 Python **3.11+**，支持 Windows / Linux。
 
 ```bash
-git clone https://github.com/Libotry/pr-stat.git
-cd pr-stat
+git clone https://github.com/Libotry/pr-stats.git
+cd pr-stats
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1

@@ -29,7 +29,7 @@ def repo_name(value: str) -> str:
     parts = value.split("/")
     if (len(parts) != 2 or not NAME.fullmatch(parts[0]) or
             not REPOSITORY.fullmatch(parts[1]) or parts[1] in (".", "..")):
-        raise StatsError("CONFIG_INVALID", "Repository must be owner/name, e.g. Libotry/pr-stat", 2)
+        raise StatsError("CONFIG_INVALID", "Repository must be owner/name, e.g. Libotry/pr-stats", 2)
     return value
 
 
@@ -203,7 +203,7 @@ def load_config(args: argparse.Namespace) -> Config:
 CONFIG_TEMPLATE = '''schema_version = 1
 accounts = ["YOUR_GITHUB_LOGIN"]
 orgs = []
-repos = ["Libotry/pr-stat"]
+repos = ["Libotry/pr-stats"]
 base_branches = ["main"]
 start = "2026-01-01"
 end = "2026-12-31"
@@ -225,5 +225,5 @@ same_author_only = false
 
 # Optional per-repository exact base refs:
 # [repo_branches]
-# "Libotry/pr-stat" = ["main"]
+# "Libotry/pr-stats" = ["main"]
 '''

@@ -16,7 +16,7 @@ keywords = ["github", "pull-request", "statistics", "excel"]
 github-pr-stats = "github_pr_stats.cli:main"
 
 [project.urls]
-Repository = "https://github.com/Libotry/pr-stat"
+Repository = "https://github.com/Libotry/pr-stats"
 
 [tool.setuptools.packages.find]
 where = ["src"]
