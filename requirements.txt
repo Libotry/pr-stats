@@ -1,0 +1,4 @@
+# Runtime dependencies, Python >=3.11; direct and transitive versions pinned.
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+tzdata==2025.2

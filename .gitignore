@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.packages/
+build/
+dist/
+*.egg-info/
+.cache_github_pr_stats/
+*.xlsx
+*.manifest.json
+*.metrics.json
+*.partial.json
+.smoke/
+/tmp*/
+/tests/tmp*/
+/tests/.tmp*/
+.coverage
